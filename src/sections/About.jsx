@@ -159,8 +159,8 @@ export function About() {
               (CGPA {education.cgpa}).
             </p>
             <p>
-              I like turning ideas into things people can open and use: a party game you play on your phone, an AI that
-              helps debug code, a solar system you can fly through, a lab for breaking a distributed system on purpose.
+              I like turning ideas into things people can open and use: a benchmark that tests how well AI understands
+              Telugu, a voice assistant for Android, a party game you play on your phone, a solar system you can fly through.
             </p>
             <p>Right now I'm open to internships and freelance work.</p>
           </div>

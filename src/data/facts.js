@@ -115,6 +115,21 @@ export const projects = [
     stack: ['Java', 'Android', 'Speech recognition', 'Text-to-speech', 'Gemini API', 'GitHub Actions'],
   },
   {
+    slug: 'mochi',
+    name: 'Mochi',
+    kind: 'Doomscrolling pet',
+    live: null,
+    repo: 'https://github.com/LHarsha/end-doom-scroll',
+    summary:
+      'A tiny pet that wanders along the bottom of your feed and closes the tab when you’ve been doomscrolling too long.',
+    details: [
+      'Shows up on Instagram Reels, TikTok, YouTube Shorts, Facebook, X and Reddit; a bar under it fills with every swipe',
+      'At 75% it starts sweating and nagging; at 100% it climbs the wall, boops a big red × and closes the tab',
+      'A Chrome, Edge or Brave extension, plus an Android app that draws the same pet over the Instagram app',
+    ],
+    stack: ['JavaScript', 'Chrome extension (Manifest V3)', 'Java', 'Android accessibility service'],
+  },
+  {
     slug: 'groundrag',
     name: 'GroundRAG',
     kind: 'Research paper, co-author',

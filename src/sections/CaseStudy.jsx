@@ -14,7 +14,7 @@ function Shot({ shot, className }) {
   return (
     <figure className={`case__shot ${className}`}>
       <div className="case__shot-frame">
-        <img src={shot.src} width={shot.width} height={shot.height} alt={shot.alt} decoding="async" />
+        <img src={shot.src} width={shot.width} height={shot.height} alt={shot.alt} decoding="async" style={shot.position && { objectPosition: shot.position }} />
       </div>
       <figcaption>{shot.caption}</figcaption>
     </figure>

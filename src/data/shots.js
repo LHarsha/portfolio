@@ -1,5 +1,5 @@
 // Screenshots of the live projects, taken from the deployed apps on 2026-10-24 (Solar System and
-// Raft Failure Lab on 2026-11-02, Telugu LLM Eval on 2026-11-06).
+// Raft Failure Lab on 2026-11-02, Telugu LLM Eval on 2026-11-06, Mochi on 2026-12-02 from its demo feed).
 // Voice Agent is an Android app with nothing to screenshot; it shows a drawing (src/art/VoiceOrb.jsx).
 // tv: cropped to the TV screen's shape · wide: desktop (1440×900) · tall: phone (390×844).
 import syncTv from '../assets/shots/sync-or-solo-tv.webp';
@@ -17,6 +17,9 @@ import raftTall from '../assets/shots/raft-failure-lab-tall.webp';
 import teluguTv from '../assets/shots/telugu-llm-eval-tv.webp';
 import teluguWide from '../assets/shots/telugu-llm-eval-wide.webp';
 import teluguTall from '../assets/shots/telugu-llm-eval-tall.webp';
+import mochiTv from '../assets/shots/mochi-tv.webp';
+import mochiWide from '../assets/shots/mochi-wide.webp';
+import mochiTall from '../assets/shots/mochi-tall.webp';
 
 const TV = { width: 800, height: 657 };
 const WIDE = { width: 1440, height: 900 };
@@ -47,5 +50,11 @@ export const shots = {
     tv: { src: teluguTv, ...TV, alt: 'Telugu LLM Eval leaderboard: 30 questions, 2 models evaluated, Gemma 4 31B at 93.3% and Gemini 3.5 Flash-Lite at 86.7% against a random-guess baseline' },
     wide: { src: teluguWide, ...WIDE, alt: 'Telugu LLM Eval on a laptop: the leaderboard with scores per capability and 95% confidence intervals for each model', caption: 'The leaderboard: two models and a random baseline' },
     tall: { src: teluguTall, ...TALL, alt: 'Telugu LLM Eval on a phone: the leaderboard rows with each model’s confidence interval', caption: 'The leaderboard, on a phone' },
+  },
+  mochi: {
+    tv: { src: mochiTv, ...TV, alt: 'Mochi, a small peach-coloured pet, frowning at the bottom of a feed with a speech bubble: "okay. that’s ENOUGH."' },
+    wide: { src: mochiWide, ...WIDE, alt: 'Mochi has closed the feed: a dark page reading "Mochi closed this tab. go do something nice", with Mochi beside the red × saying "bye bye, feed"', caption: 'Time’s up on the demo feed: Mochi closes the tab' },
+    // Mochi sits at the bottom of the screen, so the cropped phone frame keeps the bottom in view
+    tall: { src: mochiTall, ...TALL, alt: 'Mochi on a phone, at the bottom of the feed, saying "you’ve been scrolling for a while... wrap it up?"', caption: 'Getting worried, on a phone', position: 'bottom' },
   },
 };
